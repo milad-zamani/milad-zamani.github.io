@@ -1,2 +1,2 @@
-# miladzamani.github.io
+# mzamani.github.io
 Personal academic website of Milad Zamani
